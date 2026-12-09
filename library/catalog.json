@@ -1,0 +1,697 @@
+{
+  "creator": "马里亚纳仇人（有课）",
+  "profile": "https://www.xiaohongshu.com/user/profile/641436fd00000000110227ef",
+  "observed": "2026-12-08",
+  "items": [
+    {
+      "ref": "R01",
+      "note_id": "6a19ca0f000000003503b716",
+      "title": "AIGC服装品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a19ca0f000000003503b716",
+      "file": "media/6a19ca0f000000003503b716.mp4",
+      "seconds": 15.07,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 1991994,
+      "sha256": "3ca66f91b08d852012d4258ffe0210fa327ab5d581296f4dd9d32955ade73f9d",
+      "preview": "previews/6a19ca0f000000003503b716.jpg"
+    },
+    {
+      "ref": "R02",
+      "note_id": "6a17034e0000000035027f68",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a17034e0000000035027f68",
+      "file": "media/6a17034e0000000035027f68.mp4",
+      "seconds": 15.07,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 1972397,
+      "sha256": "76c2865771c51a4943a50b39458b4d810ce2cfe28afc79d3a4b2de2009705bc8",
+      "preview": "previews/6a17034e0000000035027f68.jpg"
+    },
+    {
+      "ref": "R03",
+      "note_id": "6b15b33500000000280120c9",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6b15b33500000000280120c9",
+      "file": "media/6b15b33500000000280120c9.mp4",
+      "seconds": 15.07,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 1444564,
+      "sha256": "658a209c96bc608f7b72ac65a4b076d57bdb17ae9b8052dab680d49d009d8d89",
+      "preview": "previews/6b15b33500000000280120c9.jpg"
+    },
+    {
+      "ref": "R04",
+      "note_id": "6afec10b000000002a02b0ca",
+      "title": "娇兰蓝调｜心动邂逅",
+      "source": "https://www.xiaohongshu.com/explore/6afec10b000000002a02b0ca",
+      "file": "media/6afec10b000000002a02b0ca.mp4",
+      "seconds": 28.7,
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 8228446,
+      "sha256": "22f8a042bcf37582e6bb6824eb4b0f2da846188a7ea4bd123b51347cff07e515",
+      "preview": "previews/6afec10b000000002a02b0ca.jpg"
+    },
+    {
+      "ref": "R05",
+      "note_id": "6afb53fb000000002a02de1e",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6afb53fb000000002a02de1e",
+      "file": "media/6afb53fb000000002a02de1e.mp4",
+      "seconds": 18.07,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 2012997,
+      "sha256": "7773179763c3cc27db86b6866356a66ca8a053a882616ba4d852ea4cacd9c649",
+      "preview": "previews/6afb53fb000000002a02de1e.jpg"
+    },
+    {
+      "ref": "R06",
+      "note_id": "6af89392000000002b01c826",
+      "title": "MARSHALL｜让世界，跟着节奏失控",
+      "source": "https://www.xiaohongshu.com/explore/6af89392000000002b01c826",
+      "file": "media/6af89392000000002b01c826.mp4",
+      "seconds": 31.77,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 4200507,
+      "sha256": "bac116289fe2374c5b39742658cc085aa5c9e1e90f81ad71f55839000ad2fc1d",
+      "preview": "previews/6af89392000000002b01c826.jpg"
+    },
+    {
+      "ref": "R07",
+      "note_id": "6af60ec70000000025013563",
+      "title": "圣诞节特辑二",
+      "source": "https://www.xiaohongshu.com/explore/6af60ec70000000025013563",
+      "file": "media/6af60ec70000000025013563.mp4",
+      "seconds": 25.8,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 3954683,
+      "sha256": "c13db500b22dcf9201e2138c481bd6ead53ede908f8c579e7c5be7946d7840b9",
+      "preview": "previews/6af60ec70000000025013563.jpg"
+    },
+    {
+      "ref": "R08",
+      "note_id": "6af359e5000000001f014ff0",
+      "title": "AIGC圣诞节特辑一",
+      "source": "https://www.xiaohongshu.com/explore/6af359e5000000001f014ff0",
+      "file": "media/6af359e5000000001f014ff0.mp4",
+      "seconds": 20.07,
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 6413768,
+      "sha256": "3276bea14e0b2d0d27af0c0189b2a5ed742f24f3aa48a7d243f5324a88eee411",
+      "preview": "previews/6af359e5000000001f014ff0.jpg"
+    },
+    {
+      "ref": "R09",
+      "note_id": "6af07cf5000000002a0126d8",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6af07cf5000000002a0126d8",
+      "file": "media/6af07cf5000000002a0126d8.mp4",
+      "seconds": 15.37,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 2051708,
+      "sha256": "df904724777cc70e6abdf94fd56b12e5bc88d9a86b8a0691710c14dd6ce053f4",
+      "preview": "previews/6af07cf5000000002a0126d8.jpg"
+    },
+    {
+      "ref": "R10",
+      "note_id": "6ae5cda6000000001200c37d",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6ae5cda6000000001200c37d",
+      "file": "media/6ae5cda6000000001200c37d.mp4",
+      "seconds": 25.07,
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 4982463,
+      "sha256": "7d645ec283b264a35187d22513abf3aeee279b4df17a79f139a4ba0c59832dde",
+      "preview": "previews/6ae5cda6000000001200c37d.jpg"
+    },
+    {
+      "ref": "R11",
+      "note_id": "6ae0fb71000000002203ad89",
+      "title": "万圣节特辑",
+      "source": "https://www.xiaohongshu.com/explore/6ae0fb71000000002203ad89",
+      "file": "media/6ae0fb71000000002203ad89.mp4",
+      "seconds": 41.1,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 25667582,
+      "sha256": "c185d439b7a0acbfb636b0a11f714974d07c12b817168a303864ca0fd97ccc9c",
+      "preview": "previews/6ae0fb71000000002203ad89.jpg"
+    },
+    {
+      "ref": "R12",
+      "note_id": "6adce42e0000000033021694",
+      "title": "万圣节特辑",
+      "source": "https://www.xiaohongshu.com/explore/6adce42e0000000033021694",
+      "file": "media/6adce42e0000000033021694.mp4",
+      "seconds": 30.4,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 19122749,
+      "sha256": "ea3a2d5b66f2c1233879c43f4057eeb04907e1c6c04565b49344b44d7272fb73",
+      "preview": "previews/6adce42e0000000033021694.jpg"
+    },
+    {
+      "ref": "R13",
+      "note_id": "6adbb6d1000000003301d4f6",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6adbb6d1000000003301d4f6",
+      "file": "media/6adbb6d1000000003301d4f6.mp4",
+      "seconds": 23.57,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 2344723,
+      "sha256": "651bc94df9902b1fdc7001d0f878dcab273d10b02209e7cf7d161a6eba96c357",
+      "preview": "previews/6adbb6d1000000003301d4f6.jpg"
+    },
+    {
+      "ref": "R14",
+      "note_id": "6acd3f4700000000180105fe",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6acd3f4700000000180105fe",
+      "file": "media/6acd3f4700000000180105fe.mp4",
+      "seconds": 20.93,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 2575514,
+      "sha256": "b90df553648b867a27fa1ae8663f836554a13a6b21af7d110e6a4a1061d2e2ad",
+      "preview": "previews/6acd3f4700000000180105fe.jpg"
+    },
+    {
+      "ref": "R15",
+      "note_id": "6ac340cd000000001500f868",
+      "title": "KARLISM｜出格，才是日常",
+      "source": "https://www.xiaohongshu.com/explore/6ac340cd000000001500f868",
+      "file": "media/6ac340cd000000001500f868.mp4",
+      "seconds": 30.83,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 4555118,
+      "sha256": "bf6a790b5a142abf3e5e69c8c4240449c7db433fdc00a80f42910f279d2e3e15",
+      "preview": "previews/6ac340cd000000001500f868.jpg"
+    },
+    {
+      "ref": "R16",
+      "note_id": "6ac296b5000000001203a41d",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6ac296b5000000001203a41d",
+      "file": "media/6ac296b5000000001203a41d.mp4",
+      "seconds": 20.07,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 2577175,
+      "sha256": "abef368842875cecd764d7ec0dcad031b7b6712586c364be121ec4b2ab833dd0",
+      "preview": "previews/6ac296b5000000001203a41d.jpg"
+    },
+    {
+      "ref": "R17",
+      "note_id": "6abe8b87000000000a02532c",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6abe8b87000000000a02532c",
+      "file": "media/6abe8b87000000000a02532c.mp4",
+      "seconds": 17.03,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 2891144,
+      "sha256": "75cd44b9dea1f5f7d4d5f5ed7011a32ad66841c4afb81168e741b65922ba54c2",
+      "preview": "previews/6abe8b87000000000a02532c.jpg"
+    },
+    {
+      "ref": "R18",
+      "note_id": "6aa6c65f000000002902c0a8",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6aa6c65f000000002902c0a8",
+      "file": "media/6aa6c65f000000002902c0a8.mp4",
+      "seconds": 20.07,
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 4123501,
+      "sha256": "a0c2d70691f539c2bc4d1bf8cff0c04a512587018fcc990dfb94bc51282ac5ab",
+      "preview": "previews/6aa6c65f000000002902c0a8.jpg"
+    },
+    {
+      "ref": "R19",
+      "note_id": "6aa438e200000000110395af",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6aa438e200000000110395af",
+      "file": "media/6aa438e200000000110395af.mp4",
+      "seconds": 30.07,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 5618371,
+      "sha256": "62f571808abbf58f7644b3b076da5725c1631f49e48ccb568753b4711113a924",
+      "preview": "previews/6aa438e200000000110395af.jpg"
+    },
+    {
+      "ref": "R20",
+      "note_id": "6a9e999d00000000260176dc",
+      "title": "GPT6+blender+Seedance2.5",
+      "source": "https://www.xiaohongshu.com/explore/6a9e999d00000000260176dc",
+      "file": "media/6a9e999d00000000260176dc.mp4",
+      "seconds": 30.07,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 2678024,
+      "sha256": "bca91621ad7958080688d31db4439581417aa3910c144f19dd8da3cd8be8c9c9",
+      "preview": "previews/6a9e999d00000000260176dc.jpg"
+    },
+    {
+      "ref": "R21",
+      "note_id": "6a9b0cf10000000028029572",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a9b0cf10000000028029572",
+      "file": "media/6a9b0cf10000000028029572.mp4",
+      "seconds": 30.13,
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 15261278,
+      "sha256": "841d086167f32d9f0adbccfd165c5460aea5928a92da760771c9492044abbcbb",
+      "preview": "previews/6a9b0cf10000000028029572.jpg"
+    },
+    {
+      "ref": "R22",
+      "note_id": "6a91c55c000000002902b1e8",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a91c55c000000002902b1e8",
+      "file": "media/6a91c55c000000002902b1e8.mp4",
+      "seconds": 32.8,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 2792241,
+      "sha256": "f72980b241d3ee51f2de57e2705ac9c870e44e6f4868caa71483f087a5d86f11",
+      "preview": "previews/6a91c55c000000002902b1e8.jpg"
+    },
+    {
+      "ref": "R23",
+      "note_id": "6a8dd058000000002503f038",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a8dd058000000002503f038",
+      "file": "media/6a8dd058000000002503f038.mp4",
+      "seconds": 25.13,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 2246606,
+      "sha256": "27a5eb7c72fc4440ede13edff4256fd39ac5536047196ebacd5fd267d6ae85ab",
+      "preview": "previews/6a8dd058000000002503f038.jpg"
+    },
+    {
+      "ref": "R24",
+      "note_id": "6a8c694a0000000017008303",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a8c694a0000000017008303",
+      "file": "media/6a8c694a0000000017008303.mp4",
+      "seconds": 25.2,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 4186940,
+      "sha256": "2f0368f12c3db9f5fd72b37161c269e0bdb39b28772e1049f720f7cdc8d840b6",
+      "preview": "previews/6a8c694a0000000017008303.jpg"
+    },
+    {
+      "ref": "R25",
+      "note_id": "6a80cbcf000000003301d25d",
+      "title": "七夕特辑-爱情过山车",
+      "source": "https://www.xiaohongshu.com/explore/6a80cbcf000000003301d25d",
+      "file": "media/6a80cbcf000000003301d25d.mp4",
+      "seconds": 30.13,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "audio": true,
+      "bytes": 3797565,
+      "sha256": "9fa6244c59a9afa48b825d4d4d6c864357e8b86567c1f6c1196906a598896904",
+      "preview": "previews/6a80cbcf000000003301d25d.jpg"
+    },
+    {
+      "ref": "R26",
+      "note_id": "6a7f4ff000000000280035ae",
+      "title": "七夕特辑-不要回头",
+      "source": "https://www.xiaohongshu.com/explore/6a7f4ff000000000280035ae",
+      "file": null
+    },
+    {
+      "ref": "R27",
+      "note_id": "6a7de70c00000000280046ff",
+      "title": "七夕特辑-忘记礼物吧",
+      "source": "https://www.xiaohongshu.com/explore/6a7de70c00000000280046ff",
+      "file": null
+    },
+    {
+      "ref": "R28",
+      "note_id": "6a7b3366000000002500ecd7",
+      "title": "情绪感是什么感",
+      "source": "https://www.xiaohongshu.com/explore/6a7b3366000000002500ecd7",
+      "file": null
+    },
+    {
+      "ref": "R29",
+      "note_id": "6a7777b00000000028003656",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a7777b00000000028003656",
+      "file": null
+    },
+    {
+      "ref": "R30",
+      "note_id": "6a75ce8300000000210211e4",
+      "title": "在看什么？",
+      "source": "https://www.xiaohongshu.com/explore/6a75ce8300000000210211e4",
+      "file": null
+    },
+    {
+      "ref": "R31",
+      "note_id": "6a6ce7fa0000000033037eb6",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a6ce7fa0000000033037eb6",
+      "file": null
+    },
+    {
+      "ref": "R32",
+      "note_id": "6a67a8f50000000004028321",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a67a8f50000000004028321",
+      "file": null
+    },
+    {
+      "ref": "R33",
+      "note_id": "6a6456ad000000000101c219",
+      "title": "你来接管",
+      "source": "https://www.xiaohongshu.com/explore/6a6456ad000000000101c219",
+      "file": null
+    },
+    {
+      "ref": "R34",
+      "note_id": "6a6396f9000000000301ca38",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a6396f9000000000301ca38",
+      "file": null
+    },
+    {
+      "ref": "R35",
+      "note_id": "6a5e4c7100000000110177c0",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a5e4c7100000000110177c0",
+      "file": null
+    },
+    {
+      "ref": "R36",
+      "note_id": "6a590d0f000000000100c1ec",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a590d0f000000000100c1ec",
+      "file": null
+    },
+    {
+      "ref": "R37",
+      "note_id": "6a560a5e000000001c025934",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a560a5e000000001c025934",
+      "file": null
+    },
+    {
+      "ref": "R38",
+      "note_id": "6a534a61000000001700a796",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a534a61000000001700a796",
+      "file": null
+    },
+    {
+      "ref": "R39",
+      "note_id": "6a4fb1f4000000002101802d",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a4fb1f4000000002101802d",
+      "file": null
+    },
+    {
+      "ref": "R40",
+      "note_id": "6a4d5716000000002200b91e",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a4d5716000000002200b91e",
+      "file": null
+    },
+    {
+      "ref": "R41",
+      "note_id": "6a4a8fbf000000001603d531",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a4a8fbf000000001603d531",
+      "file": null
+    },
+    {
+      "ref": "R42",
+      "note_id": "6a49fcf60000000016025954",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a49fcf60000000016025954",
+      "file": null
+    },
+    {
+      "ref": "R43",
+      "note_id": "6a495711000000001603e593",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a495711000000001603e593",
+      "file": null
+    },
+    {
+      "ref": "R44",
+      "note_id": "6a37d37b000000001700bbe3",
+      "title": "AIGC视觉实验",
+      "source": "https://www.xiaohongshu.com/explore/6a37d37b000000001700bbe3",
+      "file": null
+    },
+    {
+      "ref": "R45",
+      "note_id": "6a36746c00000000170088da",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a36746c00000000170088da",
+      "file": null
+    },
+    {
+      "ref": "R46",
+      "note_id": "6a2e91e8000000000800135a",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a2e91e8000000000800135a",
+      "file": null
+    },
+    {
+      "ref": "R47",
+      "note_id": "6a2d8e63000000001603fac2",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a2d8e63000000001603fac2",
+      "file": null
+    },
+    {
+      "ref": "R48",
+      "note_id": "6a2c444c000000002200be56",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a2c444c000000002200be56",
+      "file": null
+    },
+    {
+      "ref": "R49",
+      "note_id": "6a23ee7f0000000022017e93",
+      "title": "AIGC品牌创意视频",
+      "source": "https://www.xiaohongshu.com/explore/6a23ee7f0000000022017e93",
+      "file": null
+    },
+    {
+      "ref": "R50",
+      "note_id": "6a206e59000000002201472b",
+      "title": "AIGC品牌创意视频",
+      "source": "https://www.xiaohongshu.com/explore/6a206e59000000002201472b",
+      "file": null
+    },
+    {
+      "ref": "R51",
+      "note_id": "6a1da3270000000007020e30",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a1da3270000000007020e30",
+      "file": null
+    },
+    {
+      "ref": "R52",
+      "note_id": "6a1c1e7b000000000603626d",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a1c1e7b000000000603626d",
+      "file": null
+    },
+    {
+      "ref": "R53",
+      "note_id": "6a15c25b0000000036000ca2",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a15c25b0000000036000ca2",
+      "file": null
+    },
+    {
+      "ref": "R54",
+      "note_id": "6a1482d10000000035031a74",
+      "title": "AIGC品牌创意短片",
+      "source": "https://www.xiaohongshu.com/explore/6a1482d10000000035031a74",
+      "file": null
+    },
+    {
+      "ref": "R55",
+      "note_id": "6a145260000000003502c09d",
+      "title": "想看我的建模吗，新OOTD展示（附提示词）",
+      "source": "https://www.xiaohongshu.com/explore/6a145260000000003502c09d",
+      "file": null
+    },
+    {
+      "ref": "R56",
+      "note_id": "6a1139f40000000006037cad",
+      "title": "AIGC品牌短片",
+      "source": "https://www.xiaohongshu.com/explore/6a1139f40000000006037cad",
+      "file": null
+    },
+    {
+      "ref": "R57",
+      "note_id": "6a0d9cb50000000006034452",
+      "title": "如何6张图完成一支AIGC短片",
+      "source": "https://www.xiaohongshu.com/explore/6a0d9cb50000000006034452",
+      "file": null
+    },
+    {
+      "ref": "R58",
+      "note_id": "69fc49cb000000002202addd",
+      "title": "AIGC广告制作思路技巧分享",
+      "source": "https://www.xiaohongshu.com/explore/69fc49cb000000002202addd",
+      "file": null
+    },
+    {
+      "ref": "R59",
+      "note_id": "69f99af10000000022026bcb",
+      "title": "AIGC微恐概念短片",
+      "source": "https://www.xiaohongshu.com/explore/69f99af10000000022026bcb",
+      "file": null
+    },
+    {
+      "ref": "R60",
+      "note_id": "69f09e020000000022024d0c",
+      "title": "AIGC游戏实况",
+      "source": "https://www.xiaohongshu.com/explore/69f09e020000000022024d0c",
+      "file": null
+    },
+    {
+      "ref": "R61",
+      "note_id": "69eb390c0000000011023001",
+      "title": "AIGC服饰短片，运镜技巧",
+      "source": "https://www.xiaohongshu.com/explore/69eb390c0000000011023001",
+      "file": null
+    },
+    {
+      "ref": "R62",
+      "note_id": "69e8d19b000000001d01b3a7",
+      "title": "回到2000的天使",
+      "source": "https://www.xiaohongshu.com/explore/69e8d19b000000001d01b3a7",
+      "file": null
+    },
+    {
+      "ref": "R63",
+      "note_id": "69e84d2200000000210045ee",
+      "title": "回到2000年的天使",
+      "source": "https://www.xiaohongshu.com/explore/69e84d2200000000210045ee",
+      "file": null
+    },
+    {
+      "ref": "R64",
+      "note_id": "69e0eeba000000001e00f727",
+      "title": "AIGC邪典",
+      "source": "https://www.xiaohongshu.com/explore/69e0eeba000000001e00f727",
+      "file": null
+    },
+    {
+      "ref": "R65",
+      "note_id": "69df3e92000000002301734b",
+      "title": "我的第一部AI漫剧，工具制作分享",
+      "source": "https://www.xiaohongshu.com/explore/69df3e92000000002301734b",
+      "file": null
+    },
+    {
+      "ref": "R66",
+      "note_id": "69d25a90000000001a027857",
+      "title": "窒息感创意短片",
+      "source": "https://www.xiaohongshu.com/explore/69d25a90000000001a027857",
+      "file": null
+    },
+    {
+      "ref": "R67",
+      "note_id": "69d1f21f000000002102f12b",
+      "title": "一分钟完成创意短片",
+      "source": "https://www.xiaohongshu.com/explore/69d1f21f000000002102f12b",
+      "file": null
+    },
+    {
+      "ref": "R68",
+      "note_id": "69ce1c580000000021013ed3",
+      "title": "一分钟做一条品牌短片",
+      "source": "https://www.xiaohongshu.com/explore/69ce1c580000000021013ed3",
+      "file": null
+    },
+    {
+      "ref": "R69",
+      "note_id": "69cbf23400000000210045b8",
+      "title": "一分钟设计一条品牌短片",
+      "source": "https://www.xiaohongshu.com/explore/69cbf23400000000210045b8",
+      "file": null
+    },
+    {
+      "ref": "R70",
+      "note_id": "69ca5650000000001b0007be",
+      "title": "一分钟完成情绪感时装大片（附提示词）",
+      "source": "https://www.xiaohongshu.com/explore/69ca5650000000001b0007be",
+      "file": null
+    }
+  ]
+}
