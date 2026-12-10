@@ -1,6 +1,6 @@
 # Lumina 品牌故事片导演
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README-en.md)
 
 上传一张品牌 Logo，再写下品牌背景和想讲的故事。Skill 会指导 Lumina Canvas Agent 从 70 条样片中自动选主参考，把它的画面构图、色光、镜头次序和揭示手法用于新故事，逐镜生成并剪辑成片。
 
@@ -8,7 +8,7 @@
 
 ## 在画布里使用
 
-1. 在 Skill 导入入口选择 **lumina-brand-video.zip**。如果界面让你选文件夹，先解压，选择直接包含 `SKILL.md` 的 `lumina-brand-video` 文件夹。包内所有文件都是 UTF-8 Markdown 或 JSON。
+1. 在 Skill 导入入口选择 **lumina-brand-video.zip**。如果界面让你选文件夹，先解压，选择直接包含 `SKILL.md` 的 `lumina-brand-video` 文件夹。专用导入包只含 `SKILL.md` 与 `references`。README 和完整媒体清单保留在 GitHub。原片库单独下载，无需导入。
 2. 在画布启用这个 Skill，添加 Logo 原图，发送品牌背景和故事。受众、时长、画幅和片尾文案都可选填。
 3. Agent 按故事选片，把主参考编号和时间点落实到分镜，再依据当前模型和画布权限生成、合成与导出。若平台弹出模型或用量确认，按实际提示完成确认。
 

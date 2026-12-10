@@ -8,7 +8,7 @@ Upload your brand logo and describe the brand and the story you want to tell. Th
 
 ## Use it in Canvas
 
-1. Select **lumina-brand-video.zip** in the Skill importer. If it asks for a folder, extract the ZIP and select the `lumina-brand-video` folder containing `SKILL.md`. The import package contains only UTF-8 Markdown and JSON.
+1. Select **lumina-brand-video.zip** in the Skill importer. If it asks for a folder, extract the ZIP and select the `lumina-brand-video` folder containing `SKILL.md`. The import ZIP contains only `SKILL.md` and `references`. The bilingual README and full media manifest are available on GitHub. The offline video library is a separate download and does not need to be imported.
 2. Enable the Skill on a canvas, add the original logo image and send your brand background and story. Audience, length, aspect ratio and closing copy are optional.
 3. The agent matches the story to a reference, maps its timecoded visual decisions to a storyboard and proceeds through generation and editing. Complete any model or credit confirmation shown by your workspace.
 
