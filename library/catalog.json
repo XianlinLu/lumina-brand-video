@@ -1,5 +1,6 @@
 {
   "creator": "马里亚纳仇人（有课）",
+  "creator_scope": "R01–R70",
   "items": [
     {"ref":"R01","title":"AIGC服装品牌创意短片","style":"电梯里的造型交接","tags":["时装","身份反转","两代人"],"file":"media/R01.mp4","preview":"previews/R01.jpg","seconds":15.07,"width":1080,"height":1920,"fps":30.0,"audio":true,"bytes":1992017,"sha256":"2fc0669888da2f8ecd24439258da26c5cddfaefc6b9a87a25598a7f790add573"},
     {"ref":"R02","title":"AIGC品牌创意短片","style":"滑板驶入街头画幅","tags":["年轻","街头","城市","平面设计"],"file":"media/R02.mp4","preview":"previews/R02.jpg","seconds":15.07,"width":720,"height":1280,"fps":30.0,"audio":true,"bytes":2689847,"sha256":"2e13364bed4646b7881f52143ed9bff069f179e488042756dd909f918066fbe6"},
@@ -70,6 +71,7 @@
     {"ref":"R67","title":"一分钟完成创意短片","style":"纹样藏进自然生物","tags":["服装","纹样","自然","发现"],"file":"media/R67.mp4","preview":"previews/R67.jpg","seconds":24.1,"width":720,"height":1280,"fps":30.0,"audio":true,"bytes":4486226,"sha256":"cd08965d63114fd70dc47ccb65eea34fdf7a5745c88ee2f291008c8fa43a82a1"},
     {"ref":"R68","title":"一分钟做一条品牌短片","style":"从积水标牌到鞋款陈列","tags":["鞋履","城市","日常反转","静物"],"file":"media/R68.mp4","preview":"previews/R68.jpg","seconds":15.03,"width":720,"height":1280,"fps":30.0,"audio":true,"bytes":7589650,"sha256":"2d2406bdaa364d1f4700950830170b954abb26e218c0d8a5240bdf99fe163e73"},
     {"ref":"R69","title":"一分钟设计一条品牌短片","style":"瞳孔里的图形变奏","tags":["眼镜","美妆","标识","极近景"],"file":"media/R69.mp4","preview":"previews/R69.jpg","seconds":15.03,"width":720,"height":1280,"fps":30.0,"audio":true,"bytes":2144507,"sha256":"7b356820cd5ceeb864b7d5380b1beaa05eebbca3b6cb9d84b889afc2d6547c57"},
-    {"ref":"R70","title":"一分钟完成情绪感时装大片（附提示词）","style":"不同色场里的时装海报","tags":["时装","艺术","情绪","群像"],"file":"media/R70.mp4","preview":"previews/R70.jpg","seconds":21.0,"width":720,"height":1280,"fps":1.0,"audio":true,"bytes":1774345,"sha256":"6af211101dee2d9813c0f40d229c35855db37b2356d1b54b914bb1e63277ca85"}
+    {"ref":"R70","title":"一分钟完成情绪感时装大片（附提示词）","style":"不同色场里的时装海报","tags":["时装","艺术","情绪","群像"],"file":"media/R70.mp4","preview":"previews/R70.jpg","seconds":21.0,"width":720,"height":1280,"fps":1.0,"audio":true,"bytes":1774345,"sha256":"6af211101dee2d9813c0f40d229c35855db37b2356d1b54b914bb1e63277ca85"},
+    {"ref":"R71","title":"MULTRA 趣味图形与色彩的动态设计","style":"从纸面色点到交织的品牌标志","tags":["动态识别","趣味图形","形态匹配","单图生视频"],"file":"media/R71.mp4","preview":"previews/R71.jpg","seconds":60.0,"width":1280,"height":720,"fps":24.0,"audio":true,"bytes":14307291,"sha256":"4f6f91d9eaa45cbe895ef70a3a6fa7fd4055c70095bce6d41418d079d301a8cd","input_image":"inputs/R71.png","input_sha256":"253dac024649ac437b86500c3235bc57e1420b91d5601fded3d080d5d93c77f4","source":"用户提供的标准案例"}
   ]
 }
