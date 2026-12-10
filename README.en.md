@@ -1,31 +1,35 @@
-# Brand Film Director for Lumina
+# Brand Story Film Director for Lumina
 
 [简体中文](README.md) · **English**
 
-Turn a brand brief, product assets and a selected reference film into a storyboard, shot prompts and editable clips on BytePlus Lumina Canvas. Each reference has a stable library ID, a link to its original post and a local file status.
+Upload your brand logo and describe the brand and the story you want to tell. The Skill directs Lumina Canvas Agent to choose a reference from 70 films, adapt its framing, lighting, shot sequence and reveal to your story, then generate, edit and export the film.
 
-[Download the Skill and video library](https://github.com/XianlinLu/lumina-brand-video/releases/latest/download/lumina-brand-video.zip) · [Skill instructions](SKILL.md) · [Reference catalog](library/catalog.json)
+[Download the Lumina Skill import ZIP](https://github.com/XianlinLu/lumina-brand-video/releases/latest/download/lumina-brand-video.zip) · [Download all 70 videos and the offline library](https://github.com/XianlinLu/lumina-brand-video/releases/latest/download/brand-film-library.zip)
 
-## First project
+## Use it in Canvas
 
-1. Extract the ZIP and open `library/index.html` in a browser. Search by title or reference ID, play a film and note the moment you want to study.
-2. Open your project in [Lumina Canvas](https://ai.byteplus.com/lumina/en/ai-canvas). Add your product photos, logo and the selected MP4. Paste the body of [SKILL.md](SKILL.md) into Canvas Agent, followed by the brief. For a file-based agent, load the extracted `lumina-brand-video` folder as a skill.
-3. Specify whether you need a storyboard, an editable draft or an exported film. Check the result against the supplied product photos, logo and approved copy. See the [canvas execution notes](references/lumina-canvas.md) for shot generation and editing.
+1. Select **lumina-brand-video.zip** in the Skill importer. If it asks for a folder, extract the ZIP and select the `lumina-brand-video` folder containing `SKILL.md`. The import package contains only UTF-8 Markdown and JSON.
+2. Enable the Skill on a canvas, add the original logo image and send your brand background and story. Audience, length, aspect ratio and closing copy are optional.
+3. The agent matches the story to a reference, maps its timecoded visual decisions to a storyboard and proceeds through generation and editing. Complete any model or credit confirmation shown by your workspace.
 
-**Example brief to paste into Canvas Agent**
+> I’ve uploaded the Night Page logo. We help people who work late find a few quiet minutes to read. The story is about someone missing the last bus and realizing the next ten minutes belong to them. Choose a reference film and make a 20-second vertical brand film in its visual style. Use my logo on the end card.
 
-> Create a 15-second vertical launch film (9:16) for Zheguang, a folding desk lamp for nighttime readers. Show how the arm folds. Use my side view and hinge close-up to preserve its construction. Study R04 at 16.6–21.8 seconds for the move from a person holding the product to a product-led frame. Connect the warm light on a page to the lamp body. Finish with my supplied logo. First deliver a timed storyboard and a prompt for each shot. Reply in English.
+## Where the references come from
 
-[Four-shot worked example](references/lamp-brief.md) · [Timecoded notes on four reference films](references/reference-cuts.md)
+The import includes **70 visual reference cards**. Each gives three timecoded observations, staging and camera guidance, format, runtime, candidate visual changes and relative audio levels over four quarters. R04 moves from a blue-hour city scene into a fragrance still life. R18 uses a circular backlight to reveal clothing silhouettes. The agent can select and use these cards from just the logo and story. [Reference index](references/library-index.md) · [Worked storyboard](references/example.md)
 
-## Video reference library
+For **direct video conditioning**, the selected MP4 must also be accessible to a compatible model. Add a numbered clip to the canvas, or have the workspace owner build a Skill ZIP with resource references for all 70 clips once. End users still provide only a logo and a story. The agent prioritizes available footage on supported nodes and uses the cards when footage is unavailable. Visual fidelity depends on the model, the available reference inputs and the new story.
 
-The source is the Xiaohongshu creator 马里亚纳仇人（有课）. The profile showed 72 video cards, including two pinned entries repeated in the feed. Deduplication by post ID produced **70 works**. This snapshot contains **25 verified MP4 files** and **45 source-only entries**. Coverage reflects posts visible during collection. [Creator profile](https://www.xiaohongshu.com/user/profile/641436fd00000000110227ef)
+## Connect the videos to a workspace
 
-| File | Use |
-| --- | --- |
-| [Offline library](library/index.html) | Open after extraction to filter by title, reference ID or availability. The interface supports English and Chinese. |
-| [Reference catalog](library/catalog.json) | Original title, reference ID, source and local availability. Saved files also include duration, dimensions, audio presence, byte count and SHA-256. |
-| [Video files](library/media/) | Named by Xiaohongshu post ID, preserving the encoding and audio of the web playback version. |
+Extract the video library and open `library/index.html` to browse by reference ID or visual approach. The videos retain the supplied audio and visuals and are named `R01.mp4` through `R70.mp4`. Checksums are in the [media manifest](library/catalog.json).
 
-Credit for the reference films belongs to the original creator. Use the collection to study creative choices. Build new brand films from the project’s own product assets, approved copy and cleared audiovisual materials.
+With an authenticated Lumina CLI and Python 3.9+, run the following from the extracted `library` directory. Replace the Skill ZIP path with its actual location. The helper stages the 70 videos in the current Lumina account and writes the returned resource references into a new text-only Skill ZIP. Reuse the output path to resume in the same workspace. Choose a new output path when switching accounts or workspaces.
+
+```sh
+python3 connect_library.py /path/to/lumina-brand-video.zip --output ./my-workspace-skill.zip
+```
+
+Import `my-workspace-skill.zip` into that workspace. Compatible canvas nodes can then reference the media by its recorded resource ID. Keep the workspace ZIP and its SQLite checkpoint private. [Official Lumina CLI](https://ai.byteplus.com/lumina/en/cli)
+
+Reference films are credited to 马里亚纳仇人（有课）. Study their filmmaking techniques and use the new project’s own identity, characters, story and soundtrack.
